@@ -1,0 +1,10 @@
+{
+	"name": "iti/rag-with-gemini",
+	"description": "RAG implementation with Gemini API",
+	"require": {
+		"php": ">=7.4",
+		"guzzlehttp/guzzle": "^7.10",
+		"smalot/pdfparser": "^2.12",
+		"vlucas/phpdotenv": "^5.6"
+	}
+}

@@ -1,0 +1,5 @@
+# Add this to your .gitignore
+vendor/
+.env
+reminders.json
+composer.lock
